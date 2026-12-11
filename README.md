@@ -11,7 +11,7 @@ The user describes what a function should do (e.g. *"Write a function to find th
 
 - **Base model:** `Qwen2.5-1.5B-Instruct` (4-bit, LoRA adapters, Unsloth + TRL `GRPOTrainer`)
 - **Dataset:** MBPP (full). Official splits, prompts longer than 384 tokens removed.
-  - train: TODO_TRAIN_SIZE · validation: TODO_VAL_SIZE · test: TODO_TEST_SIZE
+  - train: 384 · validation: 90 · test: 500
 - **Reward function (unchanged from the lab statement):** number of unit tests passed / total number of tests. The generated code runs in a subprocess with a 5 s time limit.
 
 ## Results (before / after)
@@ -84,8 +84,8 @@ A Streamlit app that loads the trained model from the Hub, generates code from a
 
 ### How to run
 ```bash
-git clone https://github.com/rimakd/REPO_NAME.git
-cd REPO_NAME
+git clone https://github.com/rimakd/lab04-grpo-mbpp.git
+cd lab04-grpo-mbpp
 pip install -r requirements.txt
 streamlit run app.py
 ```
