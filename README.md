@@ -11,7 +11,7 @@ The user describes what a function should do (e.g. *"Write a function to find th
 
 - **Base model:** `Qwen2.5-1.5B-Instruct` (4-bit, LoRA adapters, Unsloth + TRL `GRPOTrainer`)
 - **Dataset:** MBPP (full). Official splits, prompts longer than 384 tokens removed.
-  - train: 384 · validation: 90 · test: 500
+  - train: 384 · validation: 90 · test: 499
 - **Reward function (unchanged from the lab statement):** number of unit tests passed / total number of tests. The generated code runs in a subprocess with a 5 s time limit.
 
 ## Results (before / after)
