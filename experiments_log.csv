@@ -1,0 +1,7 @@
+run,lr,num_generations,beta,lora_r,max_steps,val_reward
+E0_baseline,5e-06,8,0.0,16,100,0.463
+E_lr_1e-05,1e-05,8,0.0,16,100,0.4741
+E_lr_2e-06,2e-06,8,0.0,16,100,0.4296
+E_num_generations_4,1e-05,4,0.0,16,100,0.437
+E_beta_0.04,1e-05,8,0.04,16,100,0.4852
+E_lora_r_32,1e-05,8,0.04,32,100,0.4852
