@@ -1,4 +1,8 @@
 # Lab 04 — Reinforcement Learning for LLMs: Python code generation (MBPP)
+**Students:**
+- Student 1: Kadri Rim
+- Student 2: Habita Lina 
+**Course:** GenAI ING5 — Faculty of NTIC, Kasdi Merbah University, Ouargla (2026/2027)
 
 Fine-tuning a small language model with **GRPO** (reinforcement learning) so that it writes Python functions from a short description, then serving it in a Streamlit web app.
 
